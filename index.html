@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Manne Uday Kiran | Portfolio</title>
 <meta name="description" content="Portfolio of Manne Uday Kiran - Full-stack and AI developer." />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="preload" as="image" href="profile_pic-800.jpg" imagesrcset="profile_pic-400.jpg 400w, profile_pic-800.jpg 800w" imagesizes="(max-width: 960px) 84vw, 34vw" />
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <style>
   :root {
     --navy: #0a1f44;
@@ -110,7 +111,7 @@
   .photo-frame {
     position: absolute; inset: calc(var(--stage) * 0.105); border-radius: 50%; overflow: hidden; z-index: 2;
     border: 6px solid #fff; box-shadow: 0 20px 50px rgba(21, 101, 192, 0.3);
-    background: #d7ecee;
+    background: #d6ebff;
   }
   .photo-frame img {
     width: 100%; height: 100%; object-fit: cover;
@@ -410,7 +411,7 @@
   <div id="hero-canvas-wrap" class="reveal from-right">
     <div class="photo-stage">
       <div class="orbit-ring"></div>
-      <div class="photo-frame"><img src="profile_pic.png" alt="Manne Uday Kiran" /></div>
+      <div class="photo-frame"><img src="profile_pic-800.jpg" srcset="profile_pic-400.jpg 400w, profile_pic-800.jpg 800w" sizes="(max-width: 960px) 84vw, 34vw" width="800" height="800" alt="Manne Uday Kiran" fetchpriority="high" decoding="async" /></div>
       <div class="orbit" style="--dur:14s; --r:calc(var(--stage) * 0.427);">
         <span class="orb" title="Python" style="--a:0deg; --s:18px; --c:#1e88e5;"></span>
         <span class="orb diamond" title="React" style="--a:120deg; --s:12px; --c:#26c6da;"></span>
